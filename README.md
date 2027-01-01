@@ -94,7 +94,7 @@ Do **not** contact AL-KO customer service regarding this project.
 
 MIT License
 
-Copyright (c) 2026 Hubert Zechner <hubertiob@posteo.at>
+Copyright (c) 2026-2027 Hubert Zechner <hubertiob@posteo.at>
 
 This project is released under the **MIT License**.  
 See the included [LICENSE](./LICENSE) file for full details.
